@@ -39,7 +39,7 @@
 </g>
 <!-- text -->
 <text x="300" y="78" class="title ink">Konstantinos Kanellopoulos</text>
-<text x="302" y="108" class="sub muted">builds little worlds, then teaches robots to walk in them</text>
+<text x="302" y="108" class="sub muted">simulates real places, teaches robots to walk</text>
 <path d="M302 122 q120 8 250 0" stroke="#c96f4a" stroke-width="3" fill="none" stroke-linecap="round"/>
 <g class="body ink">
   <text x="302" y="158"><tspan class="label teal">BASED IN</tspan><tspan dx="14">Patras, Greece</tspan></text>
