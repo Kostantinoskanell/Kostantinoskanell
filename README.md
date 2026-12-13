@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="assets/profile-card.svg" alt="Konstantinos Kanellopoulos — builds little worlds, then teaches robots to walk in them" width="100%">
+  <img src="assets/profile-card.svg?v=2" alt="Konstantinos Kanellopoulos — builds little worlds, then teaches robots to walk in them" width="100%">
 </p>
 
 <p align="center">
+  <a href="https://kostantinoskanell.github.io/">Website</a> ·
   <a href="https://www.linkedin.com/in/konstantinos-kanellopoulos-b13a7319a/">LinkedIn</a> ·
   <a href="mailto:kankonstantinos@gmail.com">Email</a> ·
   Patras, Greece
@@ -22,7 +23,7 @@ Hi, I'm Konstantinos — an Electrical and Computer Engineering student at the U
 | DC-HAC | Data-certified hybrid adaptive control — safe learning for systems you don't fully know. Manuscripts in preparation. |
 
 <p align="center">
-  <img src="assets/toolbox.svg" alt="Toolbox: Python, C++, PyTorch, MuJoCo, ROS2, OpenGL, PyVista, SUMO, GIS, UE5, Docker, MATLAB" width="100%">
+  <img src="assets/toolbox.svg?v=2" alt="Toolbox: Python, C++, PyTorch, MuJoCo, ROS2, OpenGL, PyVista, SUMO, GIS, UE5, Docker, MATLAB" width="100%">
 </p>
 
 ## Off the keyboard
